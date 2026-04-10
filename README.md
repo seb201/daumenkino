@@ -21,12 +21,12 @@ This script allows you to easily generate structured PDF documents from a collec
 To process every supported video/GIF file in the current folder:
 
 ```bash
-python your_script_name.py --batch [OPTIONS]
+python dauenkino.py --batch [OPTIONS]
 ```
 
 **Example:** To create a collage of all videos found, laid out in a 3x4 grid, with default settings:
 ```bash
-python your_script_name.py --batch
+python dauenkino.py --batch
 ```
 
 #### 2. Single File Mode (Processing one specific file)
@@ -34,7 +34,7 @@ python your_script_name.py --batch
 To process only one designated input file:
 
 ```bash
-python your_script_name.py -i /path/to/your/input_video.mp4 [OPTIONS]
+python dauenkino.py -i /path/to/your/input_video.mp4 [OPTIONS]
 ```
 
 ### ⚙️ Options Reference
@@ -82,12 +82,12 @@ Dieses Skript ermöglicht es Ihnen, strukturierte PDF-Dokumente aus einer Sammlu
 Um alle unterstützten Video-/GIF-Dateien im aktuellen Ordner zu verarbeiten:
 
 ```bash
-python name_des_skripts.py --batch [OPTIONEN]
+python dauenkino.py --batch [OPTIONEN]
 ```
 
 **Beispiel:** Erstellung eines Collagen aus allen gefundenen Videos, angeordnet in einem 3x4 Raster mit Standardeinstellungen:
 ```bash
-python name_des_skripts.py --batch
+python dauenkino.py --batch
 ```
 
 #### 2. Einzeldatei-Modus (Verarbeitung einer spezifischen Datei)
@@ -95,7 +95,7 @@ python name_des_skripts.py --batch
 Um nur eine bestimmte Eingabedatei zu verarbeiten:
 
 ```bash
-python name_des_skripts.py -i /pfad/zu/ihrem/eingabevideo.mp4 [OPTIONEN]
+python dauenkino.py -i /pfad/zu/ihrem/eingabevideo.mp4 [OPTIONEN]
 ```
 
 ### ⚙️ Optionen-Referenz
